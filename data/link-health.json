@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:49:51.808972+00:00",
+  "generated_at": "2026-12-15T02:00:59.238665+00:00",
   "mode": "network-refresh",
   "summary": {
     "internal_checked": 1674,
@@ -16,205 +16,205 @@
       "url": "https://arxiv.org/abs/2502.14535",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:40.047294+00:00"
+      "checked_at": "2026-12-15T02:00:48.701945+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2504.15409",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:40.225951+00:00"
+      "checked_at": "2026-12-15T02:00:48.902405+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2504.21626",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:40.405987+00:00"
+      "checked_at": "2026-12-15T02:00:49.330387+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/biological-mapping/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:40.711258+00:00"
+      "checked_at": "2026-12-15T02:00:49.560644+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/brier-diversity-identity/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:41.005624+00:00"
+      "checked_at": "2026-12-15T02:00:49.791683+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/brier-score/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:41.280025+00:00"
+      "checked_at": "2026-12-15T02:00:50.007788+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/cal/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:41.551035+00:00"
+      "checked_at": "2026-12-15T02:00:50.227596+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/collective-forecasting/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:41.927504+00:00"
+      "checked_at": "2026-12-15T02:00:50.443175+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/forecast-calibration/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:42.191295+00:00"
+      "checked_at": "2026-12-15T02:00:50.679202+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/forecast-contract/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:42.452642+00:00"
+      "checked_at": "2026-12-15T02:00:50.882096+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/functional-memory/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:42.722861+00:00"
+      "checked_at": "2026-12-15T02:00:51.070818+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/functional-route/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:42.981976+00:00"
+      "checked_at": "2026-12-15T02:00:51.312465+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/fungal-medium/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:43.257481+00:00"
+      "checked_at": "2026-12-15T02:00:51.511713+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/host-specialization/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:43.564938+00:00"
+      "checked_at": "2026-12-15T02:00:51.708848+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/host/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:43.839356+00:00"
+      "checked_at": "2026-12-15T02:00:51.919008+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/inferred-context/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:44.114948+00:00"
+      "checked_at": "2026-12-15T02:00:52.109955+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/meta-prediction/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:44.388982+00:00"
+      "checked_at": "2026-12-15T02:00:52.305877+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/mmals/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:44.657438+00:00"
+      "checked_at": "2026-12-15T02:00:52.521046+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/mycorrhiza/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:44.988419+00:00"
+      "checked_at": "2026-12-15T02:00:52.724087+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/outcome-bearing-execution/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:45.264561+00:00"
+      "checked_at": "2026-12-15T02:00:53.119694+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/prediction-market/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:45.558193+00:00"
+      "checked_at": "2026-12-15T02:00:53.309548+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/probability-simplex/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:45.895055+00:00"
+      "checked_at": "2026-12-15T02:00:53.512821+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/proper-scoring-rule/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:46.148048+00:00"
+      "checked_at": "2026-12-15T02:00:53.704267+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/reconstructive-synthetic-memory/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:46.415374+00:00"
+      "checked_at": "2026-12-15T02:00:53.894203+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/route/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:46.680905+00:00"
+      "checked_at": "2026-12-15T02:00:54.086594+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/stability-plasticity/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:46.938309+00:00"
+      "checked_at": "2026-12-15T02:00:54.294647+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/torus/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:47.206406+00:00"
+      "checked_at": "2026-12-15T02:00:54.509694+00:00"
     },
     {
       "url": "https://gharbonnier78.github.io/mmals-ml-wiki/concepts/tput/",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:47.464813+00:00"
+      "checked_at": "2026-12-15T02:00:54.730538+00:00"
     },
     {
       "url": "https://github.com/gharbonnier78/ed-pomdp/tree/2ad6d996fd9bb70badbb58bd75f8e6558fd4aba6",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:48.341574+00:00"
+      "checked_at": "2026-12-15T02:00:55.662667+00:00"
     },
     {
       "url": "https://github.com/gharbonnier78/mmals-ecospec",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:49.230917+00:00"
+      "checked_at": "2026-12-15T02:00:56.418062+00:00"
     },
     {
       "url": "https://github.com/gharbonnier78/mmals/blob/3d9c8e0284f83c9fb39570a7be9aa661062b3c4c/README.md",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:50.007270+00:00"
+      "checked_at": "2026-12-15T02:00:57.049992+00:00"
     },
     {
       "url": "https://github.com/gharbonnier78/mmals/tree/3d9c8e0284f83c9fb39570a7be9aa661062b3c4c/raw_evidence",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:50.527889+00:00"
+      "checked_at": "2026-12-15T02:00:57.481108+00:00"
     },
     {
       "url": "https://github.com/gharbonnier78/siamese-embedding-compression-lab/blob/main/STUDY0_FINAL_REPORT.md",
       "ok": true,
       "status": "200",
-      "checked_at": "2026-12-07T19:49:51.338247+00:00"
+      "checked_at": "2026-12-15T02:00:58.294745+00:00"
     },
     {
       "url": "https://www.science.org/doi/10.1126/sciadv.aec8045",
       "ok": true,
       "status": "403",
-      "checked_at": "2026-12-07T19:49:51.554562+00:00"
+      "checked_at": "2026-12-15T02:00:58.891526+00:00"
     }
   ]
 }
