@@ -1,7 +1,7 @@
 ---
 title: "AtomisticSkills: hierarchical skills and MCP tools for agentic atomistic research"
 canonical_url: "https://github.com/learningmatter-mit/AtomisticSkills"
-author_or_publisher: "Bowen Deng, Bohan Li et al. (24 authors); Learning Matter group, MIT; senior authors include Connor W. Coley, Ju Li and Rafael Gómez-Bombarelli"
+author_or_publisher: "Bowen Deng, Bohan Li et al.; Learning Matter group, MIT; final authors include Connor W. Coley, Ju Li and Rafael Gómez-Bombarelli"
 publication_date: "2026-05-18"
 discovered_via: "Direct link shared by the accountable human"
 alert_topic: "scientific agents; agent skills; tool/skill/workflow decomposition"
